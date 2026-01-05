@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="calculator">
+    <input type="text" id="display" disabled>
+
+    <div class="buttons">
+        <button onclick="clearDisplay()" class="sow">C</button>
+        <button onclick="deleteLast()" class="sow">DEL</button>
+        <button onclick="appendValue('/')" class="sow">÷</button>
+        <button onclick="appendValue('*')" class="sow">×</button>
+
+        <button onclick="appendValue('7')" class="sow1">7</button>
+        <button onclick="appendValue('8')" class="sow1">8</button>
+        <button onclick="appendValue('9')" class="sow1">9</button>
+        <button onclick="appendValue('-')" class="sow">−</button>
+
+        <button onclick="appendValue('4')" class="sow1">4</button>
+        <button onclick="appendValue('5')" class="sow1">5</button>
+        <button onclick="appendValue('6')" class="sow1">6</button>
+        <button onclick="appendValue('+')" class="sow">+</button>
+
+        <button onclick="appendValue('1')" class="sow1">1</button>
+        <button onclick="appendValue('2')" class="sow1">2</button>
+        <button onclick="appendValue('3')" class="sow1">3</button>
+        <button class="equal sow" onclick="calculate()">=</button>
+
+        <button onclick="appendValue('0')" class="zero sow1">0</button>
+<button onclick="appendValue('00')" class="zero sow1">00</button>
+<button onclick="appendValue('.')" class="dot sow1">.</button>
+
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
